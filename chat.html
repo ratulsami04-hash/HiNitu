@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Chat - HiNitu</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            HiNitu
+        </div>
+
+        <button onclick="location.href='index.html'">
+            🏠 Home
+        </button>
+
+    </nav>
+
+
+    <div class="chat-container">
+
+        <div class="chat-header">
+
+            <div class="chat-avatar">
+                N
+            </div>
+
+            <div>
+
+                <h3>Nitu</h3>
+
+                <span>
+                    ● Online
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="messages">
+</div>
+
+
+        <div class="message-input">
+
+            <input
+                type="text"
+                id="message"
+                placeholder="Write a message..."
+            >
+
+            <button onclick="sendMessage()">
+                ➤
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- Supabase -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<!-- HiNitu JavaScript -->
+<script src="script.js"></script>
+
+</body>
+
+</html>
